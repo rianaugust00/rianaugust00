@@ -19,5 +19,3 @@ Estudante de Ciência da Computação na UTFPR, atuando na criação de soluçõ
 ### Contato
 
 📧 [rianaugusto.dev@gmail.com](mailto:rianaugusto.dev@gmail.com)
-
-💼 LinkedIn: linkedin.com/in/rian-augusto-de-matos-amaral-91690025a

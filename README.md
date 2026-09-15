@@ -47,32 +47,3 @@ Atualmente, meu foco está em desenvolver projetos envolvendo **ETL, SQL, Power 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-# 📈 Minha área de interesse
-
-```text
-              DADOS
-                │
-       ┌────────┴────────┐
-       │                 │
-      ETL             ANÁLISE
-       │                 │
-       ▼                 ▼
-  Tratamento        Exploração
-  Integração        Indicadores
-       │                 │
-       └────────┬────────┘
-                │
-                ▼
-        BUSINESS INTELLIGENCE
-                │
-                ▼
-          VISUALIZAÇÃO
-                │
-                ▼
-           INSIGHTS
-                │
-                ▼
-           DECISÕES 🚀

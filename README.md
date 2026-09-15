@@ -8,33 +8,6 @@ Sou estudante de **Ciência da Computação na UTFPR** e estou construindo minha
 
 Meu interesse está principalmente em entender dados, encontrar padrões, construir indicadores e transformar informações complexas em visualizações que possam apoiar decisões.
 
----
-
-## 🚀 O que estou construindo
-
-```text
-                    DATA
-                     │
-        ┌────────────┼────────────┐
-        ▼            ▼            ▼
-      SQL          PYTHON         ETL
-        │            │            │
-        └────────────┼────────────┘
-                     ▼
-               DATA ANALYSIS
-                     │
-                     ▼
-               POWER BI / BI
-                     │
-                     ▼
-                 INSIGHTS
-                     │
-                     ▼
-                DECISIONS 🚀
-```
-
----
-
 # 🧰 Data Stack
 
 ### 📊 Business Intelligence & Visualization
@@ -79,97 +52,6 @@ Meu interesse está principalmente em entender dados, encontrar padrões, constr
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge\&logo=microsoftpowerbi\&logoColor=white)
 
-```text
-EXTRACT
-   ↓
-TRANSFORM
-   ↓
-VALIDATE
-   ↓
-LOAD
-   ↓
-ANALYZE
-   ↓
-VISUALIZE
-```
-
----
-
-### ☁️ Cloud & Data Platforms
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-
-**Explorando:** Cloud Computing • Data Warehousing • Data Pipelines
-
----
-
-# 🧠 Conhecimentos
-
-### 📈 Analytics
-
-* Data Analysis
-* Exploratory Data Analysis
-* Data Cleaning
-* Data Visualization
-* KPIs & Metrics
-* Business Intelligence
-* Statistical Analysis
-* Data Storytelling
-
-### 🔄 Data Engineering
-
-* ETL / ELT
-* Data Pipelines
-* Data Transformation
-* Data Integration
-* Data Quality
-* Database Management
-
-### 🗃️ SQL
-
-* Queries
-* Joins
-* Aggregations
-* CTEs
-* Subqueries
-* Window Functions
-* Data Modeling
-
----
-
-# 🚀 Projetos
-
-## 🏢 DataClub
-
-### Dados que conectam resultados que importam.
-
-Sou fundador da **DataClub**, iniciativa voltada à coleta, tratamento e análise de dados de percepção.
-
-O objetivo é transformar respostas e opiniões em **informações úteis para tomada de decisão**.
-
-### Aplicações
-
-🏛️ Gestão Pública
-🎪 Eventos
-🏨 Turismo
-🏪 Negócios
-📊 Pesquisas de satisfação
-🔎 Pesquisas de mercado
-
-## 🔄 ETL — Festival da Costela Bovina
-
-Projeto desenvolvido para praticar um pipeline completo de **ETL**, desde a coleta e tratamento até a disponibilização dos dados para análise.
-
-**Tecnologias:**
-
-`Python` `SQL` `ETL` `Data Cleaning` `Power BI`
-
-🔗 [Ver projeto no GitHub](https://github.com/rianaugust00/etl-festival-costela)
-
----
-
 # 📚 Atualmente estudando
 
 ```text
@@ -183,24 +65,6 @@ Projeto desenvolvido para praticar um pipeline completo de **ETL**, desde a cole
 ```
 
 Meu objetivo é evoluir progressivamente de **Data Analytics → BI → Data Engineering / Data Science**.
-
----
-
-# 🎯 Objetivo profissional
-
-Estou buscando oportunidades para desenvolver experiência profissional trabalhando com **dados reais e problemas reais**.
-
-Tenho interesse especialmente em:
-
-**📊 Data Analyst**
-**📈 BI Analyst**
-**🔄 Data / Analytics Engineering**
-**🐍 Python for Data**
-**🗄️ SQL & Databases**
-
-Quero continuar desenvolvendo minha capacidade de transformar dados brutos em informações claras, confiáveis e úteis para decisões.
-
----
 
 # 💻 GitHub Stats
 

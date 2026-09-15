@@ -66,18 +66,6 @@ Meu interesse está principalmente em entender dados, encontrar padrões, constr
 
 Meu objetivo é evoluir progressivamente de **Data Analytics → BI → Data Engineering / Data Science**.
 
-# 💻 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rianaugust00&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rianaugust00&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</p>
-
----
-
 # 🤝 Vamos conversar?
 
 Estou aberto a **estágios, projetos, colaborações e networking** relacionados à tecnologia e dados.
@@ -94,12 +82,9 @@ Estou aberto a **estágios, projetos, colaborações e networking** relacionados
 
 </p>
 
----
-
 <p align="center">
 
 ### 📊 Data → Insight → Decision
 
 <i>Construindo soluções orientadas por dados.</i>
-
 </p>
